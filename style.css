@@ -1,0 +1,302 @@
+       html::-webkit-scrollbar, 
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Scroll suave al navegar por el menú */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Compensa la altura del navbar fijo para que no tape el título de la sección */
+section[id], div#habilidades {
+  scroll-margin-top: 80px;
+}
+
+       /* Estilos generales */
+    .nombre{
+      color:#f700ff
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color:  #c193f1;
+}
+
+
+    /* Sección principal-Nombre */
+    .hero {
+      background: linear-gradient(135deg, #1c0430, #23014d);
+      color: rgb(255, 255, 255);
+      padding: 100px 0;
+       width: 100%;
+    }
+
+    .hero-titulo {
+      font-size: clamp(1.8rem, 6vw, 3rem);
+    }
+
+    .foto-perfil {
+      width: 200px;
+      height: 200px;
+      border-radius: 100%;
+      border: 4px solid #1c0720;
+      object-fit: cover;
+          transition: .4s;
+
+    }
+    .foto-perfil:hover{
+    transform: scale(1.05);
+}
+
+    .section-title {
+      color: #000000;
+      font-weight: bold;
+      margin-bottom: 25px;
+    }
+
+    .card img {
+      height: 220px;
+      object-fit: contain;
+      background-color: #370d5c;
+    }
+
+    footer {
+      background-color: #290833;
+      color: rgb(0, 0, 0);
+      padding: 15px;
+      text-align: center;
+    }
+
+    /* Modo oscuro */
+    .dark-mode {
+      background-color: #45115e;
+      color: white;
+    }
+
+    .dark-mode .card {
+      background-color: #14011f;
+      color: white;
+    }    
+
+    /* Títulos principales en modo oscuro */
+.dark-mode .section-title {
+  color: white;
+}
+
+.dark-mode .section-title i {
+  color: white;
+}
+
+.dark-mode #habilidades .cuadro-icono {
+  color: white;
+  border-color: white;
+}
+
+/* Página de Habilidades en modo oscuro */
+.dark-mode .habilidades-detalle h1¨{
+  color: #d9b3ff;
+}
+.dark-mode .habilidades-detalle h3 {
+  color: #6713bb;
+}
+
+.dark-mode .habilidades-detalle p {
+  color: white;
+}
+
+.columna-sobre-mi{
+    border-right: 2px solid rgba(255, 0, 255, 0.5);
+    padding-right: 30px;
+}
+
+.cuadro-icono{
+    width: 80px;
+    height: 80px;
+    border: 1px solid #000000;
+    border-radius: 20px;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    margin: auto;
+}
+
+.bloque-foto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.redes-sociales{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    color: rgb(238, 25, 238);
+}
+
+/* Efecto hover en los botones de redes sociales */
+.btn-red{
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-red i{
+    transition: transform 0.25s ease;
+    font-size: 18px;
+}
+
+.btn-red:hover{
+    transform: translateY(-4px) scale(1.1);
+}
+
+.btn-red:hover i{
+    transform: rotate(8deg);
+}
+
+.btn-red-instagram:hover{
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    border-color: transparent;
+    box-shadow: 0 6px 14px rgba(220, 39, 67, 0.5);
+}
+
+.btn-red-linkedin:hover{
+    background-color: #0077b5;
+    border-color: transparent;
+    box-shadow: 0 6px 14px rgba(0, 119, 181, 0.5);
+}
+
+.btn-red-email:hover{
+    background-color: #d44638;
+    border-color: transparent;
+    box-shadow: 0 6px 14px rgba(212, 70, 56, 0.5);
+}
+
+.cuadro-icono{
+    width: 90px;
+    height: 90px;
+    border: 1px solid #000000;
+    border-radius: 20px;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    margin: auto;
+    transition: transform .3s ease, box-shadow .3s ease, background-color .3s ease;
+    cursor: pointer;
+}
+
+.cuadro-icono:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.25);
+    background-color: #8a43e0;
+}
+
+.cuadro-icono i{
+    transition: transform .3s ease, color .3s ease;
+}
+
+.cuadro-icono:hover i{
+    transform: scale(1.2);
+    color: white;
+}
+
+/* Habilidades */
+.habilidades-detalle {
+  min-height: 100vh;
+  background-color: #c193f1;
+}
+
+.habilidades-detalle h1 {
+  color: #23014d;
+  font-weight: bold;
+}
+.habilidades-detalle h3 {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #23014d;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+}
+
+.habilidades-detalle h3 i {
+  color: #8a43e0;
+  font-size: 26px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.habilidades-detalle h3:hover {
+  transform: translateY(-4px);
+  color: #8a43e0;
+}
+
+.habilidades-detalle h3:hover i {
+  transform: scale(1.2) rotate(-8deg);
+  color: #d502ff;
+}
+.habilidades-detalle p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #3b2a4d;
+  margin-top: 8px;
+  text-align: justify;
+}
+
+.habilidades-detalle .card {
+  border-radius: 15px;
+  border: none;
+}
+
+
+/* Fin Habilidades */
+@media (max-width: 768px){
+    .hero{
+        padding: 70px 0 40px;
+    }
+
+    .hero .container{
+        max-width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .hero .row{
+        margin-left: 0;
+        margin-right: 0;
+        justify-content: center;
+    }
+
+    .hero [class*="col-"]{
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .hero [class*="col-"]:last-child{
+        margin-top: 25px;
+    }
+
+    .foto-perfil{
+        width: 150px;
+        height: 150px;
+    }
+
+
+    .columna-sobre-mi{
+        border-right: none;
+        padding-right: 0;
+        border-bottom: 2px solid rgba(255, 0, 255, 0.5);
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+}

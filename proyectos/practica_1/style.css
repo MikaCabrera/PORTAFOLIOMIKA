@@ -1,0 +1,82 @@
+/* Fondo general */
+body{
+    background: linear-gradient(135deg, #1c0430, #5b1f8f);
+    font-family: Arial, sans-serif;
+    color: white;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Contenedor principal */
+.contenedor{
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    color: #333;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.3);
+}
+
+/* Títulos */
+h1{
+    text-align: center;
+    color: #7b2cbf;
+    margin-bottom: 20px;
+}
+
+h2{
+    color: #5a189a;
+    border-bottom: 2px solid #c77dff;
+    padding-bottom: 10px;
+}
+
+/* Imagen */
+img{
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    transition: .3s;
+}
+
+img:hover{
+    transform: scale(1.05);
+}
+
+/* Párrafos */
+p{
+    line-height: 1.8;
+}
+
+/* Separador */
+hr{
+    border: none;
+    height: 2px;
+    background: #c77dff;
+}
+
+/* Listas */
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+ul li{
+    background: #f3e8ff;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+/* Menú */
+ul li a{
+    text-decoration: none;
+    color: #5a189a;
+    font-weight: bold;
+    transition: .3s;
+}
+
+ul li a:hover{
+    color: #9d4edd;
+}

@@ -1,0 +1,98 @@
+/* Fondo general */
+body{
+    background: linear-gradient(135deg, #1c0430, #5b1f8f);
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Caja principal */
+.main-box{
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,.35);
+    margin-top: 40px;
+}
+
+/* Encabezado */
+.bg-primary{
+    background: linear-gradient(90deg, #3b0764, #7b2cbf) !important;
+}
+
+.bg-primary .col-10{
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+}
+.row.bg-primary{
+    margin: 0;
+    background: linear-gradient(90deg, #3b0764, #7b2cbf) !important;
+}
+
+/* Etiquetas */
+label{
+    font-weight: bold;
+    color: #4a148c;
+}
+
+/* Campos */
+input{
+    border: 2px solid #d0b3ff;
+    border-radius: 12px;
+    padding: 8px;
+    transition: .3s;
+}
+
+input:focus{
+    outline: none;
+    border-color: #7b2cbf;
+    box-shadow: 0 0 10px rgba(123,44,191,.4);
+}
+
+/* Botón buscar */
+.form-group .btn-primary{
+    background: #7b2cbf;
+    border: none;
+}
+
+/* Botones inferiores */
+.btn{
+    border-radius: 12px;
+    transition: all .3s ease;
+}
+
+/* .btn:hover{
+    transform: translateY(-3px);
+} */
+
+/* Guardar */
+.btn-success{
+    background: #7b2cbf;
+    border: none;
+}
+
+/* Modificar */
+.btn-warning{
+    background: #c77dff;
+    border: none;
+    color: white;
+}
+
+/* Eliminar */
+.btn-danger{
+    background: #d62828;
+    border: none;
+}
+
+/* Cancelar y Salir */
+.btn-primary{
+    background: #5a189a;
+    border: none;
+}
+
+/* Área de botones */
+.text-right{
+    border-top: 1px solid #e9d5ff;
+    background: #faf7ff;
+}

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portafolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR / Menú superior -->
+     <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <i class="fa-brands fa-bluesky"></i>
+        <i class="bi bi-code-slash"></i> Mi Portafolio
+      </a>
+
+      <!-- Botón para menú en celular -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Enlaces del menú -->
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+
+        <!-- Botón modo oscuro -->
+        <button class="btn btn-outline-light btn-sm ms-3" onclick="modoOscuro()">
+         <i class="fa-solid fa-moon"></i>
+         
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INICIO -->
+  <section id="inicio" class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+
+         <!-- Imagen de perfil -->
+        <div class="col-md-6 text-center bloque-foto">
+          <img src="./recursos/foto2.jpeg" class="foto-perfil" alt="Foto de perfil">
+        
+          <!-- Redes sociales -->
+          <div class="redes-sociales">
+            <a href="https://www.instagram.com/mikamartinez_912?igsh=MW5wMWV0dHd2aWJiNA==" class="btn btn-dark btn-sm btn-red btn-red-instagram"
+            target="_blank" title="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            
+            <a href="https://www.linkedin.com/in/micaela-martinez-b342573a6" class="btn btn-dark btn-sm btn-red btn-red-linkedin"
+            target="_blank" title="Linkedin">
+             <i class="fa-brands fa-linkedin"></i></a>
+
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=micamagalimartinez@gmail.com" class="btn btn-dark btn-sm btn-red btn-red-email"
+            target="_blank" title="Gmail">
+              <i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+  <!-- Texto principal -->
+        <div class="col-md-5 text-center text-md-end ">
+          <h1 class="hero-titulo">Hola, soy <br><span class="nombre">Micaela Martinez</span></h1>
+          <h4 class="">Estudiante de Ingeniería Informática </h4>
+          <p>
+           Disfruto aprender nuevas herramientas, desarrollar proyectos y
+          afrontar desafíos que me permitan crecer profesionalmente.
+          </p>
+
+          <!-- <a href="#proyectos" class="btn btn-primary">Ver proyectos</a> -->
+          <a href="./recursos/Micaela_Martinez_cv.pdf" 
+           class="btn btn-outline-light" download>
+           <i class="fa-solid fa-download"></i> Descargar CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi" class="container py-5">
+    
+    <div class="row">
+    <div class="col-md-6">
+     <h2 class="section-title"><i class="fa-solid fa-user"></i> Sobre mí</h2>
+    <p>
+ Soy estudiante de Ingeniería Informática con una gran pasión por la tecnología y el aprendizaje continuo. Me interesan especialmente
+ áreas como la programación y las matemáticas. Disfruto desarrollar proyectos, crear soluciones prácticas y enfrentar nuevos desafíos 
+ que me permitan ampliar mis conocimientos y fortalecer mis habilidades. Además, valoro el trabajo en equipo, la creatividad y la organización
+ como herramientas fundamentales para alcanzar mis objetivos de manera eficiente y seguir creciendo tanto en el ámbito académico como profesional.
+    </p>
+    <!-- <button class="btn btn-primary">Más información</button> -->
+ </div>
+
+  <!-- HABILIDADES -->
+  <div id="habilidades" class="col-md-6">
+    <h2 class="section-title"><i class="fa-solid fa-star"></i> Habilidades</h2>
+    <div class="row g-3">
+      <!-- HTML -->
+      <div class="col-auto text-center">
+        <div class="cuadro-icono">
+         <i class="fa-brands fa-html5" title="HTML"></i>
+        </div>
+      </div>
+ <!-- CSS -->
+      <div class="col-auto text-center">
+        <div class="cuadro-icono">
+         <i class="fa-brands fa-css3-alt" title="CSS"></i>
+        </div>
+      </div>
+      <!--  Java -->
+      <div class="col-auto text-center">
+        <div class="cuadro-icono">
+     <i class="fa-brands fa-java" title="JavaScript"></i>
+       </div>
+      </div>
+ <!-- CAKE -->
+      <div class="col-auto text-center">
+        <div class="cuadro-icono">
+        <i class="fa-solid fa-cake-candles" title="Pasteleria"></i>
+        </div>
+      </div>
+ <!--  COOKIE -->
+      <div class="col-auto text-center">
+        <div class="cuadro-icono">
+         <i class="fa-solid fa-cookie" title="Reposteria"></i>
+        </div>
+      </div>
+ <!--  TIJERAS -->
+      <div class="col-auto text-center">
+        <div class="cuadro-icono">
+       <i class="fa-solid fa-scissors" title="Costura"></i>
+       </div>
+        
+      </div>
+      <a href="habilidades.html" class="btn btn-dark mt-3">
+  Ver habilidades
+</a>
+      </div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="container py-5">
+    <h2 class="section-title text-center"><i class="bi bi-briefcase-fill"></i><i class="fa-solid fa-briefcase"></i> Proyectos</h2>
+
+    <div class="row g-4">
+
+      <!-- Proyecto 1 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="./recursos/calculadora3.png" class="card-img-top" alt="Proyecto">
+          <div class="card-body">
+            <h5 class="card-title">Calculadora Web</h5>
+            <p class="card-text">
+              Calculadora básica desarrollada con HTML, CSS y JavaScript.
+            </p>
+            <a href="./proyectos/calculadora/calculadora.html" target="_blank" class="btn btn-dark btn-sm">Ver</a>
+            <!-- <a href="#" class="btn btn-outline-dark btn-sm">Código</a> -->
+          </div>
+        </div>
+      </div>
+
+    <!-- Proyecto 2 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="./recursos/formulario.png" class="card-img-top" alt="Formulario">
+        <div class="card-body">
+          <h5 class="card-title">Formulario de Usuarios</h5>
+          <p class="card-text">
+            Formulario de carga de usuarios desarrollado con HTML, CSS y Bootstrap.
+          </p>
+          <a href="./proyectos/formulario/index.html" target="_blank" class="btn btn-dark btn-sm">Ver</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 3 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="./recursos/practica.png" class="card-img-top" alt="Practica_1">
+        <div class="card-body">
+          <h5 class="card-title">Primera Practica</h5>
+          <p class="card-text">
+            Primera practica desarrollado con HTML y CSS 
+          </p>
+          <a href="./proyectos/practica_1/index.html" target="_blank" class="btn btn-dark btn-sm">Ver</a>
+        </div>
+      </div>
+    </div>
+
+    </div>
+  </section>
+
+ <!-- CONTACTO -->
+  <section id="contacto" class="container py-5">
+    <h2 class="section-title text-center"></i> <i class="fa-solid fa-inbox"></i> Contacto</h2>
+
+    <form id="form-contacto" class="row g-3" novalidate>
+      <div class="col-md-4">
+        <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Tu nombre" required minlength="2">
+        <div class="invalid-feedback">Ingresá tu nombre (mínimo 2 caracteres).</div>
+      </div>
+
+      <div class="col-md-4">
+        <input type="email" id="email" name="email" class="form-control" placeholder="Tu correo electrónico" required>
+        <div class="invalid-feedback">Ingresá un correo electrónico válido.</div>
+      </div>
+
+      <div class="col-md-4">
+        <button type="submit" class="btn btn-dark w-100">Enviar mensaje</button>
+      </div>
+
+      <div class="col-12">
+        <textarea id="mensaje" name="mensaje" class="form-control" rows="4" placeholder="Tu mensaje" required minlength="10"></textarea>
+        <div class="invalid-feedback">Escribí un mensaje de al menos 10 caracteres.</div>
+      </div>
+
+      <div class="col-12">
+        <div id="contacto-alerta" class="alert d-none" role="alert"></div>
+      </div>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Mica Martinez. Todos los derechos reservados.</p>
+  </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+   <script src="funciones.js"></script>
+</body>
+</html>
